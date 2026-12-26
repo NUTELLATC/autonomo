@@ -69,4 +69,7 @@ Primeras reglas propuestas:
 
 ## Licencia
 
-Este repositorio usa la [licencia MIT](LICENSE).
+- **Código:** [licencia MIT](LICENSE).
+- **Guiones, historias, personajes (incluido Dominican 17), dibujos e iconos:** todos los derechos reservados para NUTELLATC. No están bajo la licencia MIT.
+
+El detalle de qué archivos entran en cada grupo está en [DERECHOS.md](DERECHOS.md).
