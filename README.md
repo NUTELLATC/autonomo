@@ -69,4 +69,4 @@ Primeras reglas propuestas:
 
 ## Licencia
 
-Este repositorio no tiene una licencia de uso por ahora.
+Este repositorio usa la [licencia MIT](LICENSE).
