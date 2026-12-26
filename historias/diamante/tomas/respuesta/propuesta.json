@@ -1,0 +1,199 @@
+{
+ "planos": [
+  {
+   "nombre": "vida",
+   "palabra": 0,
+   "pieza": "no_puede_con_pesas",
+   "lugar": "gimnasio",
+   "quien": "ramonViejo",
+   "luz": "fria",
+   "acciones": [
+    {
+     "accion": "intenta",
+     "palabra": 2
+    },
+    {
+     "accion": "cae",
+     "palabra": 7
+    }
+   ],
+   "ve": "Ramón, ya con 75 años, intenta subir la barra, tiembla y se vuelve a hundir.",
+   "por_que": "Muestra toda una vida de sentadillas y que ya de viejo sigue sin bastar.",
+   "falta": ""
+  },
+  {
+   "nombre": "fuerza",
+   "palabra": 8,
+   "pieza": "aprieta_carbon",
+   "lugar": "laboratorio_con_carbon",
+   "quien": "ramonViejo",
+   "luz": "blanca",
+   "acciones": [
+    {
+     "accion": "aprieta",
+     "palabra": 9
+    },
+    {
+     "accion": "suelta",
+     "palabra": 14
+    }
+   ],
+   "ve": "Ramón viejo aprieta el carbón con todas sus fuerzas, abre las manos y sigue igual.",
+   "por_que": "Se ve que su presión no alcanza ni de cerca.",
+   "falta": ""
+  },
+  {
+   "nombre": "peor",
+   "palabra": 16,
+   "pieza": "escena",
+   "lugar": "laboratorio_con_carbon",
+   "encuadre": "medio",
+   "enfoca": "ramonViejo",
+   "acento": 18,
+   "luz": "blanca",
+   "personas": [
+    {
+     "quien": "ramonViejo",
+     "sitio": "izquierda",
+     "mira": "camara",
+     "gesto": "cabizbajo",
+     "hace": "suspira",
+     "mueve_en": 18
+    },
+    {
+     "quien": "doctora",
+     "sitio": "derecha",
+     "mira": "izquierda",
+     "gesto": "preocupado",
+     "hace": "niega",
+     "mueve_en": 21
+    }
+   ],
+   "ve": "Ramón viejo suspira abatido y la doctora niega con la cabeza, muy seria.",
+   "por_que": "Anuncia que las cosas van a empeorar.",
+   "falta": ""
+  },
+  {
+   "nombre": "horno",
+   "palabra": 23,
+   "pieza": "carbon_al_rojo",
+   "luz": "fuego",
+   "acciones": [
+    {
+     "accion": "calienta",
+     "palabra": 25
+    }
+   ],
+   "ve": "De cerca, el carbón dentro del horno pasa de negro a naranja brillante.",
+   "por_que": "Enseña la temperatura extrema justo al decir la cifra.",
+   "falta": ""
+  },
+  {
+   "nombre": "cambio",
+   "palabra": 28,
+   "pieza": "escena",
+   "lugar": "laboratorio",
+   "encuadre": "medio",
+   "enfoca": "doctora",
+   "acento": 32,
+   "luz": "blanca",
+   "personas": [
+    {
+     "quien": "doctora",
+     "sitio": "derecha",
+     "mira": "camara",
+     "gesto": "decidido",
+     "hace": "senala_izquierda",
+     "mueve_en": 30
+    },
+    {
+     "quien": "ramonViejo",
+     "sitio": "izquierda",
+     "mira": "derecha",
+     "gesto": "decidido",
+     "hace": "asiente",
+     "mueve_en": 32
+    }
+   ],
+   "ve": "La doctora señala hacia un lado y Ramón viejo asiente, decidido.",
+   "por_que": "Marca que se propone otra solución.",
+   "falta": ""
+  },
+  {
+   "nombre": "esferas",
+   "palabra": 33,
+   "pieza": "muestra_esferas",
+   "lugar": "laboratorio",
+   "quien": "ramonViejo",
+   "luz": "blanca",
+   "acciones": [
+    {
+     "accion": "vapor",
+     "palabra": 37
+    }
+   ],
+   "ve": "Ramón viejo, vestido, presenta las dos esferas de acero con pistones sujetas con arnés, y sale vapor.",
+   "por_que": "Presenta los BBL hidráulicos industriales.",
+   "falta": ""
+  },
+  {
+   "nombre": "extremos",
+   "palabra": 40,
+   "pieza": "medidor_al_maximo",
+   "lugar": "laboratorio",
+   "quien": "doctora",
+   "luz": "blanca",
+   "acciones": [
+    {
+     "accion": "sube",
+     "palabra": 42
+    },
+    {
+     "accion": "revienta",
+     "palabra": 45
+    }
+   ],
+   "ve": "La aguja salta al máximo, el vidrio se raja, sale vapor y la doctora se echa atrás.",
+   "por_que": "Cuenta que por fin hay presión y calor extremos.",
+   "falta": ""
+  },
+  {
+   "nombre": "aplauso",
+   "palabra": 47,
+   "pieza": "chocan_esferas",
+   "lugar": "laboratorio",
+   "quien": "ramonViejo",
+   "luz": "blanca",
+   "acciones": [
+    {
+     "accion": "abre",
+     "palabra": 48
+    },
+    {
+     "accion": "choca",
+     "palabra": 50
+    }
+   ],
+   "ve": "Las esferas se separan y chocan sobre el carbón con un destello blanco y humo.",
+   "por_que": "El golpe cae justo en la palabra aplaudir.",
+   "falta": ""
+  },
+  {
+   "nombre": "diamante",
+   "palabra": 55,
+   "pieza": "aparece_diamante",
+   "lugar": "laboratorio",
+   "quien": "doctora",
+   "luz": "blanca",
+   "acciones": [
+    {
+     "accion": "brilla",
+     "palabra": 59
+    }
+   ],
+   "ve": "Se va el humo, queda un diamante que gira y brilla, y la doctora asiente apenas.",
+   "por_que": "Cierra con el resultado al decir diamante.",
+   "falta": ""
+  }
+ ]
+}

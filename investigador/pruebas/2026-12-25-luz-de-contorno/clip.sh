@@ -1,0 +1,5 @@
+# uso: clip.sh <pagina> <parametros> <cuadro_de> <cuadro_a> <ancho> <salida.mp4> : saca los cuadros, dice cuanto tardo el dibujo y monta el clip mudo
+D="$(cd "$(dirname "$0")" && pwd)"; O=$(mktemp -d); P=$(mktemp -d)
+"/c/Program Files (x86)/Microsoft/Edge/Application/msedge.exe" --headless=new --disable-gpu --user-data-dir="$(cygpath -m $P)" --dump-dom "file:///$(cygpath -m "$D")/base/$1#historia=diamante&toma=pregunta&$2&w=$5&de=$3&a=$4&mide=1" 2>/dev/null > $O/d.txt
+node -e 'const fs=require("fs"),d=process.argv[1],s=fs.readFileSync(d+"/d.txt","utf8");const a=s.indexOf("INI|"),b=s.lastIndexOf("|FIN");if(a<0){console.log(s.slice(-600));process.exit(1)}const L=s.slice(a+4,b).split("|");console.log(L.shift().replace("&gt;",">"),"cuadros="+L.length);L.forEach((x,i)=>fs.writeFileSync(d+"/"+String(i).padStart(4,"0")+".jpg",Buffer.from(x.split(",")[1],"base64")))' "$(cygpath -m $O)"
+ffmpeg -v error -y -threads 2 -framerate 24 -i "$(cygpath -m $O)/%04d.jpg" -c:v libx264 -threads 2 -crf 17 -pix_fmt yuv420p "$6"; ls -la "$6"

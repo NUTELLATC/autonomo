@@ -1,0 +1,70 @@
+{
+ "avisos_de_encuadre": [],
+ "huella_toma": "bb39593b8b9ef24725cc375c7755501a",
+ "video": "noche_gouache_v1.mp4",
+ "estilo": "gouache",
+ "cuadros": 206,
+ "cuadros_dibujados": 206,
+ "huella_cuadros": "7cd5b35704fe622e1a96f04d370be7ff",
+ "huella_sonido": "71d0b380fc1f464d5089e218db4c7d2d",
+ "subtitulos": [
+  "Una noche,",
+  "los tres",
+  "oficiales bajan",
+  "a dormir",
+  "a tierra.",
+  "Su esposa ya sabe",
+  "el plan.",
+  "Le dice:",
+  "«Donde tú mueras,",
+  "moriré yo»."
+ ],
+ "guion_y_voz_no_coinciden": [
+  [
+   [
+    "sube",
+    "en"
+   ],
+   [
+    "suben"
+   ]
+  ]
+ ],
+ "voz_entendida_con_efectos": 1.0,
+ "palabras_distintas": [],
+ "cortes_en_cuadros": {
+  "seVan": 0,
+  "plan": 0,
+  "dice": 0,
+  "juntos": 0
+ },
+ "sonido_vs_accion_ms": {
+  "llega": 0,
+  "p1": 0,
+  "p2": -1,
+  "p3": -1,
+  "p4": -1,
+  "p5": 0,
+  "p6": -1,
+  "corteCuarto": 0,
+  "acerca": 0,
+  "cruje": 0,
+  "seAcerca": 1,
+  "corteJuntos": 0,
+  "asiente": 0
+ },
+ "audio_del_video_ms": 0,
+ "voz_sobre_efectos_db": {
+  "minimo": 10.3,
+  "mediana": 24.4
+ },
+ "pico_db": -1.5,
+ "fallas": [],
+ "aprobado": true,
+ "terminado_en_s": {
+  "mezcla": 0.08,
+  "dibujo": 19.57,
+  "video": 21.98,
+  "total": 24.28
+ }
+}

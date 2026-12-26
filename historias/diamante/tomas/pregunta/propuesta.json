@@ -1,0 +1,263 @@
+{
+ "planos": [
+  {
+   "nombre": "reto",
+   "palabra": 0,
+   "pieza": "escena",
+   "lugar": "laboratorio_con_carbon",
+   "luz": "blanca",
+   "encuadre": "general",
+   "enfoca": "ramon",
+   "acento": 5,
+   "personas": [
+    {
+     "quien": "ramon",
+     "sitio": "centro",
+     "mira": "camara",
+     "gesto": "decidido",
+     "hace": "postura_de_atleta",
+     "mueve_en": 5
+    },
+    {
+     "quien": "doctora",
+     "sitio": "atras_derecha",
+     "mira": "izquierda",
+     "gesto": "sereno",
+     "hace": "quieto"
+    }
+   ],
+   "ve": "Ramón se agacha como atleta, de espaldas al carbón, mientras la doctora observa muy seria.",
+   "por_que": "Presenta la pregunta: Ramón se prepara para aplaudir con total seriedad.",
+   "falta": ""
+  },
+  {
+   "nombre": "concentracion",
+   "palabra": 9,
+   "pieza": "escena",
+   "lugar": "laboratorio_con_carbon",
+   "luz": "blanca",
+   "encuadre": "cara",
+   "enfoca": "ramon",
+   "personas": [
+    {
+     "quien": "ramon",
+     "sitio": "centro",
+     "mira": "camara",
+     "gesto": "preocupado",
+     "hace": "se_seca_la_frente",
+     "mueve_en": 10
+    }
+   ],
+   "ve": "Primer plano de Ramón, muy concentrado, secándose el sudor de la frente.",
+   "por_que": "Muestra lo difícil que es la meta de crear un diamante.",
+   "falta": ""
+  },
+  {
+   "nombre": "carbono",
+   "palabra": 13,
+   "pieza": "escena",
+   "lugar": "laboratorio_con_carbon",
+   "luz": "blanca",
+   "encuadre": "medio",
+   "enfoca": "doctora",
+   "acento": 16,
+   "personas": [
+    {
+     "quien": "doctora",
+     "sitio": "izquierda",
+     "mira": "camara",
+     "gesto": "firme",
+     "hace": "senala_izquierda",
+     "mueve_en": 16
+    }
+   ],
+   "ve": "La doctora señala el pedazo de carbón con gesto de profesora.",
+   "por_que": "La voz empieza a explicar cómo el carbono se vuelve diamante.",
+   "falta": ""
+  },
+  {
+   "nombre": "prensa",
+   "palabra": 19,
+   "pieza": "prensa_aplasta",
+   "lugar": "laboratorio_con_carbon",
+   "luz": "blanca",
+   "acciones": [
+    {
+     "accion": "baja",
+     "palabra": 20
+    },
+    {
+     "accion": "aplasta",
+     "palabra": 22
+    }
+   ],
+   "ve": "La prensa verde baja y aplasta el carbón; todo tiembla y salta polvo.",
+   "por_que": "Las 750,000 libras de presión se ven como un aplastamiento enorme.",
+   "falta": ""
+  },
+  {
+   "nombre": "impacto",
+   "palabra": 23,
+   "pieza": "escena",
+   "lugar": "laboratorio",
+   "luz": "blanca",
+   "encuadre": "medio",
+   "enfoca": "ramon",
+   "personas": [
+    {
+     "quien": "ramon",
+     "sitio": "centro",
+     "mira": "camara",
+     "gesto": "asustado",
+     "hace": "se_sobresalta",
+     "mueve_en": 25
+    }
+   ],
+   "ve": "Ramón se sobresalta al ver tanta presión.",
+   "por_que": "Reacciona a la cifra justo cuando la voz dice «presión».",
+   "falta": ""
+  },
+  {
+   "nombre": "suposicion",
+   "palabra": 26,
+   "pieza": "escena",
+   "lugar": "laboratorio",
+   "luz": "blanca",
+   "encuadre": "medio",
+   "enfoca": "doctora",
+   "personas": [
+    {
+     "quien": "doctora",
+     "sitio": "izquierda",
+     "mira": "derecha",
+     "gesto": "sereno",
+     "hace": "senala_derecha",
+     "mueve_en": 29
+    },
+    {
+     "quien": "ramon",
+     "sitio": "derecha",
+     "mira": "camara",
+     "gesto": "firme",
+     "hace": "cruza_brazos",
+     "cruza_en": 30
+    }
+   ],
+   "ve": "La doctora señala a Ramón, que cruza los brazos muy serio.",
+   "por_que": "La voz plantea la suposición sobre lo que Ramón podría generar.",
+   "falta": ""
+  },
+  {
+   "nombre": "medidor",
+   "palabra": 32,
+   "pieza": "medidor",
+   "lugar": "laboratorio",
+   "quien": "doctora",
+   "luz": "blanca",
+   "acciones": [
+    {
+     "accion": "marca",
+     "palabra": 33
+    }
+   ],
+   "ve": "La aguja casi no se mueve de cero y la doctora niega con la cabeza.",
+   "por_que": "Diez libras de presión no son casi nada.",
+   "falta": ""
+  },
+  {
+   "nombre": "cifra",
+   "palabra": 37,
+   "pieza": "escena",
+   "lugar": "laboratorio_con_carbon",
+   "luz": "blanca",
+   "encuadre": "general",
+   "enfoca": "ramon",
+   "acento": 40,
+   "personas": [
+    {
+     "quien": "ramon",
+     "sitio": "centro",
+     "mira": "camara",
+     "gesto": "preocupado",
+     "hace": "postura_de_atleta",
+     "mueve_en": 39
+    },
+    {
+     "quien": "doctora",
+     "sitio": "atras_izquierda",
+     "mira": "derecha",
+     "gesto": "firme",
+     "hace": "quieto"
+    }
+   ],
+   "ve": "Ramón vuelve a agacharse para intentarlo y la cámara salta más cerca al oír la cifra.",
+   "por_que": "Las 75,000 veces caen sobre él como una exigencia enorme.",
+   "falta": ""
+  },
+  {
+   "nombre": "desanimo",
+   "palabra": 41,
+   "pieza": "escena",
+   "lugar": "laboratorio",
+   "luz": "blanca",
+   "encuadre": "cara",
+   "enfoca": "ramon",
+   "personas": [
+    {
+     "quien": "ramon",
+     "sitio": "centro",
+     "mira": "camara",
+     "gesto": "cabizbajo",
+     "hace": "suspira",
+     "mueve_en": 43
+    }
+   ],
+   "ve": "Primer plano de Ramón bajando la mirada con un suspiro.",
+   "por_que": "Entiende que está muy lejos de lograrlo.",
+   "falta": ""
+  },
+  {
+   "nombre": "decision",
+   "palabra": 44,
+   "pieza": "escena",
+   "lugar": "gimnasio",
+   "luz": "fria",
+   "encuadre": "medio",
+   "enfoca": "ramon",
+   "personas": [
+    {
+     "quien": "ramon",
+     "sitio": "centro",
+     "mira": "camara",
+     "gesto": "decidido",
+     "hace": "mueve_el_cuello",
+     "mueve_en": 46
+    }
+   ],
+   "ve": "Ya en el gimnasio, Ramón mueve el cuello, decidido a entrenar.",
+   "por_que": "Marca el cambio: naturalmente, decide ponerse más fuerte.",
+   "falta": ""
+  },
+  {
+   "nombre": "sentadilla",
+   "palabra": 47,
+   "pieza": "levanta_pesas",
+   "lugar": "gimnasio",
+   "quien": "ramon",
+   "luz": "fria",
+   "acciones": [
+    {
+     "accion": "baja",
+     "palabra": 47
+    },
+    {
+     "accion": "sube",
+     "palabra": 49
+    }
+   ],
+   "ve": "Ramón hace una sentadilla con una barra enorme y sube con fuerza.",
+   "por_que": "Muestra cómo intenta poner sus nalgas más fuertes.",
+   "falta": ""
+  }
+ ]
+}

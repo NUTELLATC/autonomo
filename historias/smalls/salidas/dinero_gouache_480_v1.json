@@ -1,0 +1,100 @@
+{
+ "avisos_de_encuadre": [
+  "plano igual (a la mitad): la cara de flaco queda tapada",
+  "plano igual (a la mitad): la cara de gigante queda tapada",
+  "plano igual (al final): la cara de viejo queda cortada por el borde",
+  "plano igual (al final): la cara de flaco queda tapada",
+  "plano igual (al final): la cara de gigante queda tapada"
+ ],
+ "huella_toma": "c9335e3e82f1f6b42e3d8b922869586f",
+ "video": "dinero_gouache_480_v1.mp4",
+ "estilo": "gouache",
+ "cuadros": 422,
+ "cuadros_dibujados": 422,
+ "huella_cuadros": "1c048aee47a76b90ae79cbb792aa46f5",
+ "huella_sonido": "ea670b2f576d65fdbe3f46203b9bc38e",
+ "subtitulos": [
+  "Es 1862,",
+  "en plena guerra",
+  "civil de Estados",
+  "Unidos.",
+  "Él tiene",
+  "veintitrés años.",
+  "Quiso comprar",
+  "la libertad",
+  "de su familia.",
+  "Costaba",
+  "ochocientos",
+  "dólares.",
+  "Él tenía cien.",
+  "Pero conoce cada",
+  "señal del puerto.",
+  "Y todos bromean",
+  "con que se parece",
+  "al capitán."
+ ],
+ "guion_y_voz_no_coinciden": [
+  [
+   [
+    "sube",
+    "en"
+   ],
+   [
+    "suben"
+   ]
+  ]
+ ],
+ "voz_entendida_con_efectos": 1.0,
+ "palabras_distintas": [],
+ "cortes_en_cuadros": {
+  "guerra": 0,
+  "edad": 0,
+  "familia": 0,
+  "precio": 0,
+  "cien": 0,
+  "senal": 0,
+  "igual": 0
+ },
+ "sonido_vs_accion_ms": {
+  "llega": 0,
+  "canonAsoma": -3,
+  "canonazo1": 39,
+  "canonazo2": 7,
+  "camina1": 0,
+  "camina2": -1,
+  "camina3": -1,
+  "suelta": 0,
+  "entraCuarto": -2,
+  "acerca": 0,
+  "pila1": 0,
+  "pila2": 0,
+  "pila3": 0,
+  "pila4": 0,
+  "pila5": -1,
+  "pila6": 0,
+  "pila7": -1,
+  "pila8": 0,
+  "barre": 0,
+  "queda": 0,
+  "jala": 964,
+  "corteCapitan": 0,
+  "abre": 1,
+  "rien": 0,
+  "cruza": 0,
+  "mira": 38
+ },
+ "audio_del_video_ms": 0,
+ "voz_sobre_efectos_db": {
+  "minimo": 7.6,
+  "mediana": 20.5
+ },
+ "pico_db": -1.5,
+ "fallas": [],
+ "aprobado": true,
+ "terminado_en_s": {
+  "mezcla": 10.84,
+  "dibujo": 21.83,
+  "video": 23.82,
+  "total": 30.78
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "avisos_de_encuadre": [
+  "plano botas (a la mitad): no se ve ninguna cara"
+ ],
+ "huella_toma": "71a038bd3b639d5f65d60b9b093cc1b7",
+ "video": "apertura_gouache_480_v1.mp4",
+ "estilo": "gouache",
+ "cuadros": 348,
+ "cuadros_dibujados": 348,
+ "huella_cuadros": "71e5be3e31d2cc29edf8cd0292014dce",
+ "huella_sonido": "2f8a0f025c041667162fd2487590dfa0",
+ "subtitulos": [
+  "Un hombre",
+  "esclavizado lleva",
+  "un barco robado",
+  "directo hacia",
+  "los cañones.",
+  "Si lo descubren,",
+  "mueren todos.",
+  "A bordo van",
+  "su esposa,",
+  "sus dos hijos",
+  "y doce personas",
+  "más.",
+  "Solo lo protege",
+  "un sombrero",
+  "de paja.",
+  "¿De quién es ese",
+  "sombrero?"
+ ],
+ "guion_y_voz_no_coinciden": [
+  [
+   [
+    "sube",
+    "en"
+   ],
+   [
+    "suben"
+   ]
+  ]
+ ],
+ "voz_entendida_con_efectos": 1.0,
+ "palabras_distintas": [],
+ "cortes_en_cuadros": {
+  "barco": 0,
+  "canon": 0,
+  "pistola": 0,
+  "familia": 0,
+  "hombres": -2,
+  "disfraz": 0,
+  "sombrero": 0
+ },
+ "sonido_vs_accion_ms": {
+  "paso1": 0,
+  "paso2": -1,
+  "paso3": -1,
+  "paso4": 0,
+  "vuelo": 0,
+  "canonRueda": -1,
+  "canonFrena": 0,
+  "corteArma": -1,
+  "amartilla": 0,
+  "disparo": 0,
+  "corteFamilia": 0,
+  "nina1": -1,
+  "nina2": -1,
+  "nina3": -1,
+  "latigazo": 1,
+  "marcha1": -1,
+  "marcha2": 0,
+  "marcha3": -1,
+  "ropa": 0,
+  "sombreroCae": 0,
+  "golpe": 0,
+  "giro": 0,
+  "cruje": 0
+ },
+ "audio_del_video_ms": 0,
+ "voz_sobre_efectos_db": {
+  "minimo": 10.7,
+  "mediana": 20.1
+ },
+ "pico_db": -1.6,
+ "fallas": [],
+ "aprobado": true,
+ "terminado_en_s": {
+  "mezcla": 4.28,
+  "dibujo": 11.27,
+  "video": 12.47,
+  "total": 18.47
+ }
+}

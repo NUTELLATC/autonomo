@@ -1,0 +1,15 @@
+{
+ "narracion":"../diamante/voz_diamante_mi_voz.mp3",
+ "guion":"historias/diamante/guion.txt",
+ "apuntes":["../diamante/GUION_diamante.md","../diamante/TOMAS_diamante_45s.md"],
+ "estilo":"gouache",
+ "reglas":[
+  "En \"laboratorio_con_carbon\" el carbón está sobre una mesa a la IZQUIERDA, un poco atrás: quien lo señala usa \"senala_izquierda\" y nadie se pone en la izquierda.",
+  "El chiste es que nadie se ríe: todos muy serios, como en un documental científico. Ramón siempre está vestido y nunca se hace nada sexual.",
+  "Usa \"ramon\" (joven) hasta \"intentas ponerlas más fuertes\"; desde \"pasaras toda tu vida\" usa siempre \"ramonViejo\". La doctora no envejece.",
+  "Luz \"blanca\" en el laboratorio, \"fria\" en el gimnasio, \"fuego\" solo con el horno.",
+  "Si una pieza especial (prensa, medidor, pesas, carbón al rojo, esferas, diamante) cuenta la frase, úsala antes que una escena de personas paradas. Los créditos, precios y tiempos que salen en los apuntes son de otro video: no los uses."],
+ "ambientes":[
+  {"si":{"pieza":["carbon_al_rojo"]},"pon":[["horno_bucle",-22]]},
+  {"si":{},"pon":[["laboratorio_bucle",-30]]}]
+}

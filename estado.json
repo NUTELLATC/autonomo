@@ -1,0 +1,31 @@
+{
+ "atendidas": [
+  "diamante/respuesta_gouache_480_v1.mp4/2026-12-25T21:17:57.788Z",
+  "smalls/apertura_gouache_480_v1.mp4/2026-12-25T21:18:40.501Z",
+  "smalls/calderas_gouache_480_v1.mp4/2026-12-25T21:19:15.486Z",
+  "smalls/dinero_gouache_480_v1.mp4/2026-12-25T21:19:53.773Z",
+  "smalls/fuertes_gouache_480_v1.mp4/2026-12-25T21:20:25.491Z",
+  "smalls/noche_gouache_480_v1.mp4/2026-12-25T21:20:28.254Z",
+  "diamante/pregunta_gouache_480_v17.mp4/2026-12-25T21:20:28.890Z",
+  "diamante/pregunta_luz_contraluz_480_v1.mp4/2026-12-25T21:20:34.106Z"
+ ],
+ "fallidas": {},
+ "no_pude": [
+  {
+   "historia": "smalls",
+   "toma": "calderas",
+   "nota": "Dice a las 3 de la mañana enciende la caldera, pero no veo ninguna caldera, no veo fuego. ¿Tú entiendes? Me hubiese gustado una toma donde hay una caldera con fuego.",
+   "motivo": "Entiendo: la voz dice que encienden las calderas y en pantalla solo se ve gente. Entre los dibujos disponibles no hay ninguna caldera ni un fuego que sirva para eso, así que primero alguien que programe tiene que dibujarla; después se puede poner en este momento, con las llamas encendiéndose justo cuando la voz dice «encienden».",
+   "tecnico": "No hay caldera en OBJETOS (bebe, mesa, vela, cajon, canon, pila), ni en las PIEZAS, ni un lugar de sala de calderas en LUGARES. No vi el código de `cabina`, pero según la nota en el borrador no se ve caldera ni fuego.\n\nPropuesta: añadir en la historia de Smalls un `OBJETOS.caldera` (o un lugar `sala_calderas`) con la boca del horno abierta y llamas animadas con `C.fuego`, con un tiempo de encendido configurable.\n\nDespués, en el plano \"calderas\" (40.7 a 43.56): usarlo en `dibujo.calderas`, encender hacia 42.12 (\"encienden\"), ajustar la cámara para que la caldera quede en primer término y los subtítulos no la tapen, y sumar el ambiente `horno_bucle` en ese tramo. `carbon_cruje_1` puede acompañar el encendido.",
+   "fecha": "2026-12-25 17:29"
+  },
+  {
+   "historia": "smalls",
+   "toma": "dinero",
+   "nota": "Me hubiese gustado más detalles en los sedimentos, que no se vea tan plano, pero está bien, como que entiendo que ese es un proyecto.",
+   "motivo": "Darle más detalle y relieve a los fondos y superficies requiere que alguien modifique el dibujo mismo; desde aquí solo puedo ajustar cámara, tiempos, poses y algunos objetos. Entendí «sedimentos» como fondos o suelos: si querías decir otra cosa (por ejemplo «segmentos» o «sentimientos»), dímelo y lo reviso.",
+   "tecnico": "El detalle de fondos y superficies está en el código de LUGARES y MUNDOS (cuarto, muelle, cabina_sin_humo, puerto) y en el estilo de render gouache. Habría que añadir allí geometría y textura (tablones, vetas, grietas, objetos de fondo, variación de tono y sombras). En los datos solo el plano \"familia\" (pieza escena) admite objetos extra (mesa, vela, cajon, canon, pila, bebe), lo que no resolvería la planitud del conjunto. La nota no indica qué plano y \"sedimentos\" es ambiguo, así que conviene confirmarlo antes de tocar código.",
+   "fecha": "2026-12-25 17:29"
+  }
+ ]
+}

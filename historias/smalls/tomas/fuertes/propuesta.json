@@ -1,0 +1,173 @@
+{
+ "planos": [
+  {
+   "nombre": "fuertes",
+   "palabra": 0,
+   "pieza": "vuelo",
+   "mundo": "rumbo_al_fuerte",
+   "luz": "noche",
+   "ve": "De noche, se ve de lejos el camino hacia el fuerte y la cámara baja.",
+   "por_que": "Sitúa el paso por los fuertes. Las dos frases van en un solo plano porque cada una es muy corta.",
+   "falta": "Un plano lateral del barco cruzando delante de un fuerte y luego de otro, para que se cuenten los dos."
+  },
+  {
+   "nombre": "peor",
+   "palabra": 5,
+   "pieza": "canon_asoma",
+   "luz": "noche",
+   "acciones": [
+    {
+     "accion": "frena",
+     "palabra": 7
+    }
+   ],
+   "ve": "Un cañón enorme rueda hacia la cámara y frena justo en «peor».",
+   "por_que": "Muestra la amenaza del último fuerte con un solo golpe visual.",
+   "falta": "El fuerte grande saliendo de la niebla."
+  },
+  {
+   "nombre": "ruegan",
+   "palabra": 8,
+   "pieza": "escena",
+   "lugar": "cabina",
+   "luz": "noche",
+   "encuadre": "medio",
+   "enfoca": "robertDisfraz",
+   "acento": 11,
+   "personas": [
+    {
+     "quien": "flaco",
+     "sitio": "izquierda",
+     "mira": "derecha",
+     "gesto": "asustado",
+     "hace": "habla",
+     "habla_desde": 9,
+     "habla_hasta": 14
+    },
+    {
+     "quien": "robertDisfraz",
+     "sitio": "centro",
+     "mira": "camara",
+     "gesto": "sereno",
+     "hace": "quieto"
+    },
+    {
+     "quien": "barbon",
+     "sitio": "derecha",
+     "mira": "izquierda",
+     "gesto": "preocupado",
+     "hace": "habla",
+     "habla_desde": 11,
+     "habla_hasta": 14
+    }
+   ],
+   "ve": "Dos hombres asustados le hablan a Robert, uno de cada lado, y él no se mueve.",
+   "por_que": "Se ve el ruego y, al mismo tiempo, que Robert no cede.",
+   "falta": "Un gesto de súplica con las manos."
+  },
+  {
+   "nombre": "derecho",
+   "palabra": 15,
+   "pieza": "escena",
+   "lugar": "cabina_sin_humo",
+   "luz": "noche",
+   "encuadre": "cara",
+   "enfoca": "robertDisfraz",
+   "acento": 18,
+   "personas": [
+    {
+     "quien": "robertDisfraz",
+     "sitio": "centro",
+     "mira": "camara",
+     "gesto": "decidido",
+     "hace": "quieto"
+    }
+   ],
+   "ve": "Cara de Robert bajo el sombrero, firme; la cámara se acerca en «despacio».",
+   "por_que": "Su calma cuenta que sigue derecho y sin apurarse.",
+   "falta": "Las manos en el timón."
+  },
+  {
+   "nombre": "senal",
+   "palabra": 19,
+   "pieza": "jala_cuerda",
+   "quien": "robertDisfraz",
+   "lugar": "cabina",
+   "luz": "noche",
+   "acciones": [
+    {
+     "accion": "jala",
+     "palabra": 21
+    }
+   ],
+   "ve": "Robert jala la cuerda del silbato y sale vapor; después se queda esperando.",
+   "por_que": "Es la señal, y la espera cubre el «Silencio».",
+   "falta": "Que el silbato se corte en seco antes de «Silencio»."
+  },
+  {
+   "nombre": "rezan",
+   "palabra": 23,
+   "pieza": "escena",
+   "lugar": "cuarto",
+   "luz": "vela",
+   "encuadre": "medio",
+   "enfoca": "hannah",
+   "personas": [
+    {
+     "quien": "hannah",
+     "sitio": "centro",
+     "mira": "camara",
+     "gesto": "preocupado",
+     "hace": "quieto",
+     "lleva": "bebe"
+    },
+    {
+     "quien": "nina",
+     "sitio": "izquierda",
+     "mira": "derecha",
+     "gesto": "asustado",
+     "hace": "quieto"
+    }
+   ],
+   "ve": "Hannah, con el bebé en brazos y la niña al lado, espera angustiada a la luz de una vela.",
+   "por_que": "Muestra el miedo de las mujeres escondidas mientras esperan.",
+   "falta": "Un gesto de rezar con los ojos cerrados y la bodega del barco."
+  },
+  {
+   "nombre": "pasan",
+   "palabra": 26,
+   "pieza": "escena",
+   "lugar": "cabina_sin_humo",
+   "luz": "noche",
+   "encuadre": "medio",
+   "enfoca": "robertDisfraz",
+   "acento": 29,
+   "personas": [
+    {
+     "quien": "viejo",
+     "sitio": "izquierda",
+     "mira": "derecha",
+     "gesto": "alegre",
+     "hace": "quieto"
+    },
+    {
+     "quien": "robertDisfraz",
+     "sitio": "centro",
+     "mira": "camara",
+     "gesto": "sereno",
+     "hace": "quieto"
+    },
+    {
+     "quien": "gigante",
+     "sitio": "derecha",
+     "mira": "izquierda",
+     "gesto": "alegre",
+     "hace": "quieto"
+    }
+   ],
+   "ve": "En la cabina, los hombres se alivian junto a Robert, que sigue sereno.",
+   "por_que": "El alivio cuenta que los dejaron pasar.",
+   "falta": "El guardia del fuerte moviendo la antorcha para dejarlos pasar."
+  }
+ ]
+}

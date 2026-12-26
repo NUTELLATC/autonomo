@@ -1,0 +1,22 @@
+<!doctype html><meta charset="utf-8"><style>body{margin:0;background:#000;display:flex}</style><body><script>
+// boceto propio: caldera con fuego en capas. enc = 0 apagada, 1 encendida. El fuego cambia cada 2 cuadros.
+const r=n=>{const s=Math.sin(n*127.1)*43758.5;return s-Math.floor(s)},TAU=6.2832;
+function caldera(c,W,H,t,enc){const s=W/480,k=Math.floor(t*12);c.save();c.scale(s,s);const h=H/s,X=250,Y=h*.47,R=88;
+ c.fillStyle='#141d2e';c.fillRect(0,0,480,h);
+ for(let i=0;i<9;i++){c.fillStyle=i%2?'#1a2538':'#172133';c.fillRect(i*54,0,51,h*.78)}
+ c.fillStyle='#0e1522';c.fillRect(0,h*.78,480,h*.22);
+ c.lineWidth=5;c.strokeStyle='#07090f';c.lineJoin='round';
+ c.fillStyle='#2b3140';c.fillRect(205,-5,90,h*.24);c.strokeRect(205,-5,90,h*.24);
+ c.beginPath();c.roundRect(75,h*.2,350,h*.6,60);c.fillStyle='#39404f';c.fill();c.stroke();
+ for(let i=0;i<11;i++)for(const y of [h*.245,h*.755]){c.beginPath();c.arc(110+i*28,y,4.5,0,TAU);c.fillStyle='#10141d';c.fill()}
+ c.beginPath();c.arc(X,Y,R+20,0,TAU);c.fillStyle='#1c212c';c.fill();c.stroke();
+ c.save();c.beginPath();c.arc(X,Y,R,0,TAU);c.fillStyle=enc?'#5a1408':'#08090d';c.fill();c.clip();
+ const cap=[['#c8330f',1.55,46],['#f0701a',1.2,37],['#ffb62e',.86,28],['#fff0a8',.5,19]];
+ cap.forEach(([col,al,an],q)=>{if(!enc)return;c.fillStyle=col;for(let i=0;i<6;i++){const x=X-R+16+i*31+(r(k+i*7+q)-.5)*12,b=Y+R,a=R*al*enc*(.7+.5*r(k*3+i*11+q*5)),v=(r(k*5+i+q)-.5)*30;c.beginPath();c.moveTo(x-an,b);c.bezierCurveTo(x-an,b-a*.5,x-an*.2+v,b-a*.6,x+v,b-a);c.bezierCurveTo(x+an*.35+v*.4,b-a*.55,x+an,b-a*.45,x+an,b);c.fill()}});
+ c.fillStyle='#0a0b10';for(let i=0;i<9;i++){c.beginPath();c.arc(X-R+i*22,Y+R-6,17+r(i)*7,0,TAU);c.fill()}
+ c.restore();c.beginPath();c.arc(X,Y,R,0,TAU);c.stroke();
+ if(enc){c.globalCompositeOperation='screen';const g=c.createRadialGradient(X,Y,30,X,Y,330);g.addColorStop(0,`rgba(255,140,40,${.55*enc})`);g.addColorStop(1,'rgba(255,90,20,0)');c.fillStyle=g;c.fillRect(0,0,480,h);
+ c.fillStyle='#ffc35a';for(let i=0;i<16;i++){const u=(r(i)+t*.6)%1;c.beginPath();c.arc(X+(r(i+40)-.5)*170+Math.sin(u*6+i)*12,Y+40-u*260,2.6*(1-u)+.7,0,TAU);c.fill()}c.globalCompositeOperation='source-over'}
+ c.restore()}
+for(const [t,e] of [[0,0],[.25,.55],[1,1]]){const k=document.createElement('canvas');k.width=480;k.height=854;document.body.append(k);caldera(k.getContext('2d'),480,854,t,e)}
+</script>

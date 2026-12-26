@@ -1,0 +1,32 @@
+<body style="margin:0;background:transparent"><canvas id="k" width="512" height="512" style="display:block"></canvas><script>
+const im=new Image();im.onload=()=>{const w=im.width,h=im.height,u=w/1122,o=document.createElement('canvas');o.width=w;o.height=h;const q=o.getContext('2d');q.drawImage(im,0,0);
+// quita el fondo claro: solo lo que esta unido al borde de la imagen
+const I=q.getImageData(0,0,w,h),d=I.data,m=new Uint8Array(w*h),P=[0,w-1],b=[d[0],d[1],d[2]],ok=i=>!m[i]&&Math.abs(d[4*i]-b[0])+Math.abs(d[4*i+1]-b[1])+Math.abs(d[4*i+2]-b[2])<15;m[0]=m[w-1]=1;while(P.length){const i=P.pop(),x=i%w;for(const j of [x?i-1:-1,x<w-1?i+1:-1,i-w,i+w])if(j>=0&&j<w*h&&ok(j)){m[j]=1;P.push(j)}}
+// huecos encerrados entre la trenza, el arete y el cuello, y luego 3 pasadas que comen el borde claro
+for(let y=195;y<285;y++)for(let x=484;x<516;x++){const i=y*w+x;if(Math.abs(d[4*i]-b[0])+Math.abs(d[4*i+1]-b[1])+Math.abs(d[4*i+2]-b[2])<24)m[i]=1}
+for(let r=0;r<3;r++){const z=m.slice();for(let y=1;y<h-1;y++)for(let x=1;x<w-1;x++){const i=y*w+x;if(!z[i]&&(z[i-1]||z[i+1]||z[i-w]||z[i+w])&&Math.min(d[4*i],d[4*i+1],d[4*i+2])>(x<492&&y>180&&y<275?205:120))m[i]=1}}
+for(let y=1;y<h-1;y++)for(let x=1;x<w-1;x++){const i=y*w+x;let n=0;for(let a=-1;a<2;a++)for(let e=-1;e<2;e++)n+=m[i+a*w+e];if(m[i])d[4*i+3]=0;else if(n)d[4*i+3]=255*Math.max(0,1-n/5)}q.putImageData(I,0,0);
+// lentes futuristas pintados sobre el mismo dibujo: planos de color sin contorno, sombra en la cara y luz que rebota en la piel. Coordenadas: recorte 440,60 ampliado 6 veces
+q.save();q.scale(u,u);q.translate(440,60);q.scale(1/6,1/6);
+const pol=(L,f,al=1)=>{q.globalAlpha=al;q.fillStyle=f;q.beginPath();L.forEach(([x,y],i)=>i?q.lineTo(x,y):q.moveTo(x,y));q.closePath();q.fill();q.globalAlpha=1};
+q.save();q.globalCompositeOperation='source-atop';q.filter='blur(3px)';
+pol([[330,560],[460,690],[640,680],[700,560],[755,520],[815,560],[870,685],[1060,680],[1110,560]],'#3a1a10',.55);
+q.globalCompositeOperation='soft-light';q.filter='blur(7px)';pol([[340,600],[420,790],[640,740],[755,620],[880,740],[1060,780],[1110,590]],'#38e8ff',.55);pol([[380,380],[560,250],[960,250],[1110,380]],'#38e8ff',.35);q.restore();
+// patas que llegan a las orejas
+pol([[262,440],[318,388],[345,440],[300,500],[268,500]],'#15171c');pol([[262,440],[318,388],[322,404],[272,456]],'#3a4048');pol([[1140,392],[1178,384],[1172,462],[1138,486]],'#101216');
+// armazon oscuro, de una pieza
+const MA=[[304,378],[420,366],[700,384],[830,384],[1060,366],[1180,376],[1176,440],[1150,474],[1116,618],[1056,652],[876,648],[838,606],[806,528],[756,496],[704,528],[664,612],[626,648],[462,654],[392,616],[350,486],[312,456]];
+pol(MA,'#16181d');pol([[304,378],[420,366],[700,384],[830,384],[1060,366],[1180,376],[1176,392],[1060,386],[830,402],[700,402],[420,386],[310,396]],'#454b55');pol([[392,616],[462,654],[626,648],[664,612],[640,622],[470,632]],'#2c3038');pol([[838,606],[876,648],[1056,652],[1116,618],[1050,630],[884,626]],'#2c3038');
+// cristal: un solo lente con planos de color, como los pliegues de su ropa
+q.save();q.beginPath();[[346,414],[430,402],[700,420],[830,420],[1056,402],[1146,412],[1130,462],[1092,598],[1046,622],[890,616],[856,584],[824,508],[756,470],[688,508],[650,586],[616,616],[474,620],[414,590],[376,480]].forEach(([x,y],i)=>i?q.lineTo(x,y):q.moveTo(x,y));q.closePath();q.clip();
+pol([[300,380],[1200,380],[1200,660],[300,660]],'#127fa6');
+for(const [f,...L] of [['#0c4f86',[300,380],[520,380],[430,660],[300,660]],['#1696bd',[430,380],[600,380],[520,660],[400,660]],['#3fd0de',[590,380],[700,380],[600,660],[505,660]],['#1b8fb6',[690,380],[790,380],[740,560],[600,660]],['#0f6a9c',[780,380],[860,380],[900,660],[740,560]],['#2bb9d2',[850,380],[960,380],[930,660],[880,660]],['#7b7fd0',[950,380],[1050,380],[1010,660],[925,660]],['#c46fae',[1040,380],[1110,380],[1090,660],[1000,660]],['#e88a7c',[1100,380],[1200,380],[1200,660],[1080,660]],['#0a3f70',[340,396],[1150,396],[1150,440],[830,456],[690,456],[360,444]]])pol(L,f,f=='#0a3f70'?.45:1);
+pol([[470,400],[545,400],[470,640],[410,640]],'#d8fbff',.55);pol([[566,400],[584,400],[508,640],[492,640]],'#d8fbff',.45);pol([[975,400],[1010,400],[960,640],[930,640]],'#ffffff',.38);
+q.filter='blur(2px)';pol([[430,520],[560,500],[640,530],[560,548],[450,548]],'#06263f',.4);pol([[870,530],[950,500],[1080,520],[1060,548],[900,550]],'#1d1c46',.35);q.restore();
+// linea de luz en el borde de arriba
+q.save();q.lineCap='round';q.strokeStyle='#8ff6ff';q.shadowColor='#27e6ff';q.shadowBlur=5;q.lineWidth=8;q.beginPath();q.moveTo(370,398);q.lineTo(430,391);q.lineTo(700,408);q.lineTo(830,408);q.lineTo(1056,391);q.lineTo(1120,397);q.stroke();q.restore();q.restore();
+const c=k.getContext('2d'),rr=()=>{c.beginPath();c.roundRect(14,14,484,484,108)};c.save();rr();c.clip();let g=c.createLinearGradient(512,0,0,512);g.addColorStop(0,'#4f7bf0');g.addColorStop(1,'#1a2a78');c.fillStyle=g;c.fillRect(0,0,512,512);
+c.fillStyle='rgba(255,140,110,.30)';c.beginPath();c.moveTo(540,-20);c.lineTo(330,-20);c.lineTo(-30,400);c.lineTo(-30,540);c.lineTo(120,540);c.fill();
+const X=360,Y=-8,L=402,s=512/L;c.scale(s,s);c.translate(-X,-Y);c.imageSmoothingQuality='high';c.shadowColor='rgba(8,12,50,.55)';c.shadowBlur=22;c.shadowOffsetX=-10;c.shadowOffsetY=6;c.drawImage(o,0,0,1122,h/u);c.shadowColor='transparent';
+c.restore();
+rr();c.lineWidth=14;c.strokeStyle='#0d1440';c.stroke()};im.src='@@IMG@@'</script></body>

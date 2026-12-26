@@ -1,0 +1,87 @@
+{
+ "narracion": "../smalls/narracion_smalls_es_v2.mp3",
+ "guion": "../smalls/narracion_smalls_v2.txt",
+ "apuntes": [
+  "../smalls/BIBLIA_smalls.md",
+  "../smalls/TOMAS_smalls.md"
+ ],
+ "estilo": "gouache",
+ "reglas": [
+  "Cuida la ropa: \"robert\" lleva chaleco y no lleva sombrero; \"robertDisfraz\" lleva abrigo y sombrero."
+ ],
+ "llevan_bebe": [
+  "hannah"
+ ],
+ "ambientes": [
+  {
+   "si": {
+    "lugar": [
+     "cuarto"
+    ]
+   },
+   "pon": [
+    [
+     "madera_cruje_2",
+     -36
+    ]
+   ]
+  },
+  {
+   "si": {
+    "luz": [
+     "dia"
+    ]
+   },
+   "pon": [
+    [
+     "puerto_dia_bucle",
+     -20
+    ]
+   ]
+  },
+  {
+   "si": {
+    "lugar": [
+     "cabina",
+     "cabina_sin_humo"
+    ]
+   },
+   "pon": [
+    [
+     "agua_puerto_bucle",
+     -20
+    ],
+    [
+     "motor_vapor_bucle",
+     -26
+    ]
+   ]
+  },
+  {
+   "si": {
+    "mundo": [
+     "rumbo_al_fuerte"
+    ]
+   },
+   "pon": [
+    [
+     "agua_puerto_bucle",
+     -20
+    ],
+    [
+     "motor_vapor_bucle",
+     -26
+    ]
+   ]
+  },
+  {
+   "si": {},
+   "pon": [
+    [
+     "agua_puerto_bucle",
+     -20
+    ]
+   ]
+  }
+ ]
+}

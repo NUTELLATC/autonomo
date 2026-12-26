@@ -1,0 +1,50 @@
+--- Color
+BIEN  codigo 420/1023 = 18 % de luz  (0.180000)
+BIEN  codigo 95/1023 = negro, 598/1023 = blanco 90 %  (0.9008)
+BIEN  ida y vuelta de la curva
+BIEN  matriz S-Gamut3.Cine a 709 contra valores conocidos  (diferencia maxima 1.3e-07)
+BIEN  grises S-Log3 por ffmpeg, rango pc  (gris medio sale [105, 105, 105] y se espera 104; todos [1, 23, 105, 181, 224, 255] / [0, 23, 104, 180, 223, 254])
+BIEN  grises S-Log3 por ffmpeg, rango tv  (gris medio sale [105, 105, 105] y se espera 104; todos [1, 23, 105, 180, 224, 255] / [0, 23, 104, 180, 223, 254])
+--- Golpes
+BIEN  musica de 120 golpes por minuto  (mide 120.0; error medio 0 ms, maximo 1; golpes de mas: 0)
+BIEN  musica de 97 golpes por minuto  (mide 97.0; error medio 0 ms, maximo 1; golpes de mas: 0)
+BIEN  musica de 140 golpes por minuto  (mide 140.0; error medio 0 ms, maximo 1; golpes de mas: 0)
+--- Clips
+      01_nitido.mp4: normal, nitidez 0.81, temblor 0.002, luz 0.2506, movimiento 1.5, escenas []
+      02_borroso.mp4: normal, nitidez 0.411, temblor 0.001, luz 0.267, movimiento 1.56, escenas []
+      03_oscuro.mp4: normal, nitidez 0.464, temblor 0.011, luz 0.0025, movimiento 1.45, escenas []
+      04_temblor.mp4: normal, nitidez 0.811, temblor 1.705, luz 0.3055, movimiento 1.55, escenas []
+      05_slog3.mp4: s-log3, nitidez 0.797, temblor 0.002, luz 0.292, movimiento 1.5, escenas []
+      06_nitido_b.mp4: normal, nitidez 0.808, temblor 0.016, luz 0.2351, movimiento 3.44, escenas []
+      07_sin_perfil.mp4: desconocido, nitidez 0.798, temblor 0.003, luz 0.305, movimiento 1.48, escenas []
+      08_dos_escenas.mp4: normal, nitidez 0.792, temblor 0.009, luz 0.2793, movimiento 1.48, escenas [3.0]
+BIEN  borroso mide menos nitido
+BIEN  temblor se detecta
+BIEN  perfiles
+BIEN  velocidad de camara  (1.5 y es 1.56 % por segundo)
+BIEN  cambio de escena en 3.0 s
+BIEN  sin cambios de escena falsos
+BIEN  clip grabado de lado: lo nota y lo endereza
+BIEN  no marca como acostado ningun clip derecho
+BIEN  segunda vez usa la ficha guardada
+--- Edicion completa
+      energetico horizontal: planos ['06', '05', '07', '05', '07', '01', '08', '06', '08'], dura 10.0, cortes en [1.33, 2.33, 3.33, 4.83, 6.33, 7.33, 8.33, 9.33]
+BIEN  energetico: aprobado  (sin fallas)
+BIEN  energetico: no usa borroso, oscuro ni temblor  ([('02', 'borroso'), ('03', 'muy oscuro o quemado'), ('04', 'mucho temblor')])
+BIEN  energetico: no repite el mismo trozo
+BIEN  energetico: los cortes vistos en la imagen son los del plan y caen en los golpes  (8 cortes vistos, error medio 17 ms, maximo 17)
+      cine tranquilo vertical: planos ['01', '06', '07'], dura 10.0, cortes en [4.33, 7.33]
+BIEN  cine tranquilo: aprobado  (sin fallas)
+BIEN  cine tranquilo: no usa borroso, oscuro ni temblor  ([('02', 'borroso'), ('03', 'muy oscuro o quemado'), ('04', 'mucho temblor'), ('05', 'habia momentos mejores'), ('08', 'demasiado corto o con cortes por todas partes')])
+BIEN  cine tranquilo: no repite el mismo trozo
+BIEN  cine tranquilo: los cortes vistos en la imagen son los del plan y caen en los golpes  (2 cortes vistos, error medio 17 ms, maximo 17)
+      documental horizontal: planos ['01', '06', '07'], dura 10.0, cortes en [4.79, 8.0]
+BIEN  documental: aprobado  (sin fallas)
+BIEN  documental: no usa borroso, oscuro ni temblor  ([('02', 'borroso'), ('03', 'muy oscuro o quemado'), ('04', 'mucho temblor'), ('05', 'habia momentos mejores'), ('08', 'demasiado corto o con cortes por todas partes')])
+BIEN  documental: no repite el mismo trozo
+BIEN  segunda vuelta guarda v2
+BIEN  el estabilizado baja el temblor  (de 1.705 a 0.016; Ningun clip paso las reglas minimas. Uso lo menos malo: revisa el material.)
+BIEN  los originales no cambiaron
+
+32 de 32 pruebas bien
+fin 0

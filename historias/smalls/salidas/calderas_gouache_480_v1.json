@@ -1,0 +1,72 @@
+{
+ "avisos_de_encuadre": [],
+ "huella_toma": "f7cc9a248c48ef37e67102ae74a84078",
+ "video": "calderas_gouache_480_v1.mp4",
+ "estilo": "gouache",
+ "cuadros": 230,
+ "cuadros_dibujados": 230,
+ "huella_cuadros": "3b0da33d65cdb970b134ca0ed484e039",
+ "huella_sonido": "ae0b765fd57a2ca6af1561a71be9817b",
+ "subtitulos": [
+  "A las tres",
+  "de la mañana,",
+  "encienden",
+  "las calderas.",
+  "Recogen",
+  "a las familias.",
+  "Entonces él",
+  "se pone",
+  "el sombrero",
+  "del capitán",
+  "y cruza",
+  "los brazos,",
+  "igual que él."
+ ],
+ "guion_y_voz_no_coinciden": [
+  [
+   [
+    "sube",
+    "en"
+   ],
+   [
+    "suben"
+   ]
+  ]
+ ],
+ "voz_entendida_con_efectos": 1.0,
+ "palabras_distintas": [],
+ "cortes_en_cuadros": {
+  "familias": 0,
+  "sombrero": 0,
+  "brazos": 0,
+  "igual": 0
+ },
+ "sonido_vs_accion_ms": {
+  "calderas_acerca": -1,
+  "familias_paso1": 0,
+  "familias_paso2": -1,
+  "familias_acerca": 0,
+  "familias_paso3": -1,
+  "sombrero_corte": 1,
+  "sombrero_ropa": 0,
+  "sombrero_sombrero": 0,
+  "sombrero_golpe": 0,
+  "brazos_corte": 0,
+  "brazos_cruza": 0,
+  "igual_corte": -1
+ },
+ "audio_del_video_ms": 0,
+ "voz_sobre_efectos_db": {
+  "minimo": 11.8,
+  "mediana": 21.5
+ },
+ "pico_db": -1.5,
+ "fallas": [],
+ "aprobado": true,
+ "terminado_en_s": {
+  "mezcla": 6.29,
+  "dibujo": 12.32,
+  "video": 13.31,
+  "total": 25.9
+ }
+}

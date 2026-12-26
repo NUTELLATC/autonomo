@@ -1,0 +1,27 @@
+{
+  "_ayuda": "plano_segundos = minimo, ideal y maximo de cada plano. movimiento_ideal = cuanto se mueve la camara, en % del ancho por segundo. pesos = que importa mas al elegir. empuje = acercamiento lento en planos quietos. contraste, saturacion y calidez: 0 es sin cambio.",
+  "cine tranquilo": {
+    "plano_segundos": [2.2, 3.4, 5.0], "patron": [1.15, 0.9, 1.0, 1.2, 0.8],
+    "movimiento_ideal": 4, "orden": "cronologico",
+    "pesos": {"nitidez": 0.35, "estabilidad": 0.30, "exposicion": 0.20, "movimiento": 0.15},
+    "contraste": 0.22, "saturacion": -0.04, "calidez": 0.012, "empuje": 0.04,
+    "fundido_segundos": 0.5, "fundido_cada": 3, "entrada_segundos": 0.5, "salida_segundos": 0.9,
+    "ambiente_con_musica_db": -20, "prefiere_voz": 0.0
+  },
+  "energetico": {
+    "plano_segundos": [0.7, 1.2, 2.0], "patron": [1.0, 0.8, 0.8, 1.3, 1.0, 0.7],
+    "movimiento_ideal": 18, "orden": "subiendo",
+    "pesos": {"nitidez": 0.30, "estabilidad": 0.15, "exposicion": 0.20, "movimiento": 0.35},
+    "contraste": 0.45, "saturacion": 0.12, "calidez": 0.0, "empuje": 0.07,
+    "fundido_segundos": 0, "fundido_cada": 0, "entrada_segundos": 0, "salida_segundos": 0.25,
+    "ambiente_con_musica_db": -26, "prefiere_voz": 0.0
+  },
+  "documental": {
+    "plano_segundos": [2.5, 4.0, 7.0], "patron": [1.2, 0.8, 1.0, 1.4],
+    "movimiento_ideal": 3, "orden": "cronologico",
+    "pesos": {"nitidez": 0.40, "estabilidad": 0.25, "exposicion": 0.25, "movimiento": 0.10},
+    "contraste": 0.12, "saturacion": 0.0, "calidez": 0.0, "empuje": 0.0,
+    "fundido_segundos": 0, "fundido_cada": 0, "entrada_segundos": 0.25, "salida_segundos": 0.5,
+    "ambiente_con_musica_db": -10, "prefiere_voz": 0.25
+  }
+}

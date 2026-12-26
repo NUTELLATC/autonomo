@@ -1,0 +1,5 @@
+<!doctype html><meta charset="utf-8"><body><script src="motor.js"></script><script src="estilos.js"></script><script>
+// Pinta cualquier toma: #historia=nombre&toma=nombre
+window.onerror=(a,b,l,k,e)=>document.body.innerHTML="<pre>ERROR "+(e?e.stack:a+l+" "+b)+"</pre>";
+const HP=new URLSearchParams(location.hash.slice(1)),TN=HP.get("toma"),HI=HP.get("historia"),pon=f=>document.write(`<script src="${f}"><\/script>`);pon(`historias/${HI}/tomas/${TN}/toma.js`);pon("piezas.js");pon('planos.js');pon(`historias/${HI}/historia.js`);pon("pinta.js")
+</script></body>

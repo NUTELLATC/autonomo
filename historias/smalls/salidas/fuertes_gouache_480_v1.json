@@ -1,0 +1,74 @@
+{
+ "avisos_de_encuadre": [],
+ "huella_toma": "44cb236187977504a8c4db70830ae458",
+ "video": "fuertes_gouache_480_v1.mp4",
+ "estilo": "gouache",
+ "cuadros": 313,
+ "cuadros_dibujados": 313,
+ "huella_cuadros": "5a63c943ae9080a099d1999cc88485c0",
+ "huella_sonido": "4e623d84a71377b2ca30e13716703a46",
+ "subtitulos": [
+  "Pasan un fuerte.",
+  "Pasan otro.",
+  "Falta el peor.",
+  "Sus hombres le",
+  "ruegan",
+  "que se aleje.",
+  "Él sigue derecho,",
+  "despacio.",
+  "Da la señal.",
+  "Silencio.",
+  "Las mujeres",
+  "rezan.",
+  "Por fin,",
+  "los dejan pasar."
+ ],
+ "guion_y_voz_no_coinciden": [
+  [
+   [
+    "sube",
+    "en"
+   ],
+   [
+    "suben"
+   ]
+  ]
+ ],
+ "voz_entendida_con_efectos": 1.0,
+ "palabras_distintas": [],
+ "cortes_en_cuadros": {
+  "peor": 0,
+  "ruegan": 0,
+  "derecho": 0,
+  "senal": 0,
+  "rezan": 0,
+  "pasan": 0
+ },
+ "sonido_vs_accion_ms": {
+  "peor_corte": -1,
+  "peor_frena": 0,
+  "ruegan_corte": -1,
+  "ruegan_acerca": 0,
+  "derecho_corte": -1,
+  "derecho_acerca": 0,
+  "senal_corte": -1,
+  "senal_jala": -1,
+  "rezan_corte": 1,
+  "pasan_corte": -1,
+  "pasan_acerca": 0
+ },
+ "audio_del_video_ms": 0,
+ "voz_sobre_efectos_db": {
+  "minimo": 9.5,
+  "mediana": 21.9
+ },
+ "pico_db": -1.5,
+ "fallas": [],
+ "aprobado": true,
+ "terminado_en_s": {
+  "mezcla": 9.66,
+  "dibujo": 18.13,
+  "video": 20.0,
+  "total": 31.2
+ }
+}

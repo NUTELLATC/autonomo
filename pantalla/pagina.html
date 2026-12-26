@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Autónomo: ¿está bien?</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/pagina.css">
+</head>
+<body>
+<main id="ver" class="ver" hidden>
+  <div class="marco">
+    <video id="video" controls playsinline preload="auto" aria-labelledby="titulo"></video>
+    <button id="reproducir" class="reproducir" type="button" hidden><span aria-hidden="true"></span>Ver video</button>
+    <p id="roto" class="roto" hidden>Este video no se pudo abrir.</p>
+  </div>
+  <section class="lado">
+    <header>
+      <p id="quedan" class="quedan"></p>
+      <h1 id="titulo" tabindex="-1"></h1>
+      <p id="datos" class="datos"></p>
+    </header>
+    <div id="revision" class="revision">
+      <p id="revision-texto"></p>
+      <ul id="revision-lista"></ul>
+    </div>
+    <div id="botones" class="botones">
+      <button id="bien" class="grande bien" type="button">Está bien<kbd>B</kbd></button>
+      <button id="mal" class="grande mal" type="button">No está bien<kbd>N</kbd></button>
+    </div>
+    <form id="queja" class="queja" hidden>
+      <h2 id="queja-titulo">¿Qué no te gustó?</h2>
+      <p class="datos">Si no quieres explicar nada, solo guarda.</p>
+      <div id="rapidos" class="rapidos" role="group" aria-labelledby="queja-titulo">
+        <button type="button" aria-pressed="false">Muy lento</button>
+        <button type="button" aria-pressed="false">Muy rápido</button>
+        <button type="button" aria-pressed="false">No se entiende</button>
+        <button type="button" aria-pressed="false">No me gusta el dibujo</button>
+        <button type="button" aria-pressed="false">El sonido</button>
+      </div>
+      <label for="nota">Con tus palabras</label>
+      <textarea id="nota" rows="3" maxlength="1500"></textarea>
+      <div class="cierre">
+        <button class="grande mal" type="submit">Guardar</button>
+        <button id="volver" class="simple" type="button">Volver</button>
+      </div>
+    </form>
+  </section>
+</main>
+<main id="nada" class="nada" hidden>
+  <h1 id="nada-titulo" tabindex="-1">No hay nada pendiente</h1>
+  <p>Cuando haya un video nuevo, aparecerá aquí solo.</p>
+</main>
+<footer id="pie" class="pie">
+  <div class="sistema">
+    <p id="autonomo" class="autonomo" hidden></p>
+    <details id="nopude" class="nopude" hidden>
+      <summary>No pude corregir esto solo <span id="nopude-cuantos"></span></summary>
+      <div class="hoja">
+        <p class="pideselo">Pídeselo a Claude.</p>
+        <ul id="nopude-lista"></ul>
+      </div>
+    </details>
+  </div>
+  <p id="ultima" role="status"></p>
+  <button id="deshacer" class="simple" type="button" hidden>Deshacer</button>
+  <p id="error" class="error" role="alert"></p>
+</footer>
+<script src="/pagina.js" type="module"></script>
+</body>
+</html>

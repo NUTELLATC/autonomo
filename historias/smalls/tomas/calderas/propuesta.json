@@ -1,0 +1,145 @@
+{
+ "planos": [
+  {
+   "nombre": "calderas",
+   "palabra": 0,
+   "pieza": "escena",
+   "lugar": "cabina",
+   "luz": "noche",
+   "personas": [
+    {
+     "quien": "gigante",
+     "sitio": "izquierda",
+     "mira": "derecha",
+     "gesto": "decidido",
+     "hace": "quieto"
+    },
+    {
+     "quien": "robert",
+     "sitio": "centro",
+     "mira": "camara",
+     "gesto": "firme",
+     "hace": "quieto"
+    },
+    {
+     "quien": "flaco",
+     "sitio": "derecha",
+     "mira": "izquierda",
+     "gesto": "preocupado",
+     "hace": "quieto"
+    }
+   ],
+   "encuadre": "medio",
+   "enfoca": "robert",
+   "acento": 6,
+   "ve": "De madrugada, Robert y dos hombres en la cabina; al decir «encienden», la cámara salta cerca entre el humo.",
+   "por_que": "Marca la hora y el arranque del plan; el humo sugiere que las calderas ya trabajan. Robert aún va sin abrigo ni sombrero.",
+   "falta": "Un cuarto de calderas con la puerta abierta y fuego naranja que ilumine las caras."
+  },
+  {
+   "nombre": "familias",
+   "palabra": 9,
+   "pieza": "escena",
+   "lugar": "muelle",
+   "luz": "noche",
+   "personas": [
+    {
+     "quien": "nina",
+     "sitio": "izquierda",
+     "mira": "derecha",
+     "gesto": "asustado",
+     "hace": "llega_caminando"
+    },
+    {
+     "quien": "hannah",
+     "sitio": "centro",
+     "mira": "camara",
+     "gesto": "decidido",
+     "hace": "llega_caminando",
+     "lleva": "bebe"
+    },
+    {
+     "quien": "viejo",
+     "sitio": "derecha",
+     "mira": "izquierda",
+     "gesto": "preocupado",
+     "hace": "llega_caminando"
+    }
+   ],
+   "encuadre": "general",
+   "enfoca": "hannah",
+   "ve": "En el muelle oscuro llegan Hannah con el bebé, la niña y un anciano.",
+   "por_que": "Muestra a las familias que van a recoger.",
+   "falta": "El barco junto al muelle con una rampa para subir, y la niña tomada de la mano de Hannah."
+  },
+  {
+   "nombre": "sombrero",
+   "palabra": 13,
+   "pieza": "se_disfraza",
+   "quien": "robert",
+   "disfraz": "robertDisfraz",
+   "lugar": "cabina",
+   "luz": "noche",
+   "acciones": [
+    {
+     "accion": "ropa",
+     "palabra": 16
+    },
+    {
+     "accion": "sombrero",
+     "palabra": 18
+    },
+    {
+     "accion": "golpe",
+     "palabra": 20
+    }
+   ],
+   "ve": "Una tela cruza la pantalla, Robert queda con el abrigo y le cae el sombrero al decir «sombrero».",
+   "por_que": "Es el momento clave del cambio; repite el disfraz de la apertura a propósito, porque ahora se cuenta cómo pasó.",
+   "falta": ""
+  },
+  {
+   "nombre": "brazos",
+   "palabra": 21,
+   "pieza": "escena",
+   "lugar": "cabina",
+   "luz": "noche",
+   "personas": [
+    {
+     "quien": "robertDisfraz",
+     "sitio": "centro",
+     "mira": "camara",
+     "gesto": "firme",
+     "hace": "cruza_brazos",
+     "cruza_en": 22
+    }
+   ],
+   "encuadre": "medio",
+   "enfoca": "robertDisfraz",
+   "ve": "Robert, con abrigo y sombrero, cruza los brazos en la cabina.",
+   "por_que": "La acción coincide con la palabra «cruza».",
+   "falta": ""
+  },
+  {
+   "nombre": "igual",
+   "palabra": 25,
+   "pieza": "escena",
+   "lugar": "cabina_sin_humo",
+   "luz": "dia",
+   "personas": [
+    {
+     "quien": "capitan",
+     "sitio": "centro",
+     "mira": "camara",
+     "gesto": "sereno",
+     "hace": "brazos_cruzados"
+    }
+   ],
+   "encuadre": "medio",
+   "enfoca": "capitan",
+   "ve": "Un destello de día: el capitán en la misma cabina, con la misma pose y el mismo encuadre.",
+   "por_que": "El corte de noche a día se lee como recuerdo y deja ver que Robert lo imita, sin decir que el capitán está a bordo esa noche.",
+   "falta": "Un efecto de recuerdo, como bordes borrosos o color apagado, para que no parezca que el capitán está ahí."
+  }
+ ]
+}
