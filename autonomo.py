@@ -102,13 +102,24 @@ def vuelta():
     for h,n in TO:
         if not hecho(h,n,480) and not hecho(h,n,1080): video(h,n,480,E)
     return hay
+CANAL={'ultima':0,'proceso':None}
+def canal():
+    """Cada 12 horas estudia como le va al canal de YouTube (canal/estudia.py), sin esperar a que termine. Solo si ya esta conectado."""
+    p=CANAL['proceso']
+    if p and p.poll() is None: return
+    if p and p.returncode==0: dice('Estudie el canal de YouTube. Lo que encontre esta en canal/privado/INFORME.md.')
+    elif p and p.returncode==2: dice('No pude leer el canal de YouTube: el permiso se vencio. Doble clic en canal/Conectar YouTube.cmd.')
+    elif p: dice('No pude estudiar el canal de YouTube esta vez; lo intento en 12 horas.')
+    CANAL['proceso']=None
+    if not os.path.exists('canal/privado/token.json') or time.time()-CANAL['ultima']<12*3600: return
+    CANAL['ultima']=time.time(); CANAL['proceso']=subprocess.Popen([sys.executable,'-X','utf8','canal/estudia.py','--callado'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
 if __name__=='__main__':
     uno=socket.socket()
     try: uno.bind(('127.0.0.1',4174))
     except OSError: sys.exit('Autonomo ya esta trabajando en otra ventana.')
     dice('Autonomo esta trabajando. Deja esta ventana abierta.')
     while True:
-        try: vuelta()
+        try: vuelta(); canal()
         except Exception as e: dice('Algo fallo en esta vuelta:',repr(e)[:300])
         if q.una_vuelta: break
         time.sleep(5)
