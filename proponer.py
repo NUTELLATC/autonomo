@@ -35,6 +35,11 @@ PJ=en(CAT['personajes']); ESQ=ob({'planos':li(ob({'nombre':s,'palabra':n,'pieza'
  'personas':li(ob({'quien':PJ,'sitio':en(SITIOS),'mira':en(MIRA),'gesto':en(GESTOS),'hace':en(HACE),'habla_desde':n,'habla_hasta':n,'cruza_en':n,'mueve_en':n,**({'lleva':en(['nada','bebe'])} if HJ.get('llevan_bebe') else {})},['quien','sitio','mira','gesto','hace']),maxItems=5),'encuadre':en(['general','medio','cara']),'enfoca':PJ,'acento':n,'acciones':li(ob({'accion':s,'palabra':n},['accion','palabra']))},['nombre','palabra','pieza','ve','por_que','falta','luz']),minItems=2,maxItems=14)},['planos'])
 LEE=lambda f:open(f,encoding='utf-8').read()
 YA=set()
+def del_canal():
+    """Reglas que salen de los numeros del canal de YouTube (canal/estudia.py). Si no hay, ninguna."""
+    try:
+        sys.path.insert(0,os.path.join(A,'canal')); import estudia; return ["Lo que dicen los numeros del canal: "+x for x in estudia.para_director()]
+    except Exception: return []
 def previas():
     R=[]
     for f in sorted(glob.glob(HI+'/tomas/*/toma.js')):
@@ -66,7 +71,7 @@ REGLAS
 - "escena" es el plano libre: da "lugar", "personas", "encuadre" y "enfoca"; "acento" es la palabra en la que la camara salta mas cerca. Maximo 3 personas adelante. "cruza_brazos" los cruza en la palabra "cruza_en"; "niega" y "asiente" mueven la cabeza; "postura_de_atleta" se agacha con brazos listos; los demas gestos ("se_inclina", "se_sobresalta", "senala_...", "suspira", "se_seca_la_frente", "mueve_el_cuello") caen en la palabra "mueve_en". "lleva": "bebe" le pone el bebe en brazos (mira a la camara). En "cara" pon una sola persona.
 - Que nadie se quede parado: casi toda persona hace algo que cuente la frase; "quieto" solo para quien mira desde atras. No repitas el mismo gesto en dos planos seguidos. Las piezas con "una_vez" salen una sola vez en toda la historia.
 - Usa solo personajes, lugares, luces y piezas de la lista. Si la historia pide algo que no existe, elige lo mas cercano que NO cuente algo falso y explica en "falta" que habria que crear. Si no falta nada, "falta" va vacio.
-{chr(10).join("- "+x for x in HJ["reglas"])}
+{chr(10).join("- "+x for x in HJ["reglas"]+del_canal())}
 - "ve": una frase corta que describe el plano para que lo apruebe una persona. "nombre": una palabra en minusculas sin acentos.
 """
 def lector(nota=''):

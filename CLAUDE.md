@@ -52,6 +52,7 @@ Nunca publica, no gasta créditos y guarda todas las versiones.
 | `memoria/` | Cuadros, mezclas y escuchas ya hechos. Se puede borrar. Tope 3 GB: se borra lo que lleva más tiempo sin usarse |
 | `estado.json` | Qué respuestas ya atendió (`atendidas`), qué falló al hacer (`fallidas`) y qué no pudo corregir (`no_pude`) |
 | `investigador/` | Agente que estudia estilos y deja propuestas. Corre solo cada 6 horas. Experimenta en `../taller_investigador/` |
+| `canal/` | Lee los números del canal de YouTube (solo lectura), compara los videos y saca reglas de arranque, ritmo y final que `proponer.py` le da al director. `autonomo.py` lo lanza cada 12 horas. Lo privado (permiso de Google, números, reglas, informe) va en `canal/privado/`, que no se sube. Detalles en `canal/LEEME.md` |
 | `camara/` | Edita solo material grabado con cámara. Uso en `camara/LEEME.md` |
 | `proponer.py` | Lee el guion, propone los planos y deja `tablero.png` para aprobar |
 | `hacer.py` | Hace la toma completa: dibuja, mezcla, pone subtítulos, monta y revisa |
@@ -167,3 +168,4 @@ Sus instrucciones de turno están en la computadora de Windows, no en este repos
 - Corregir lo que pide código nuevo (otro dibujo, personaje o lugar): queda en `estado.json`, en `no_pude`.
 - Los personajes, lugares y piezas de un mundo nuevo todavía los escribe Claude a mano.
 - Que aprenda los gustos del dueño para los próximos videos: es un plan, todavía sin aprobar. Está en `README.md`.
+- `canal/` está escrito pero sin probar contra YouTube: falta conectarlo una vez en la computadora de Windows (`canal/Conectar YouTube.cmd`).

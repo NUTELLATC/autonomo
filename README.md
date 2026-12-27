@@ -31,6 +31,7 @@ Para proponer y corregir usa Claude o Codex. Si uno no contesta, prueba con el o
 | `historias/` | Guiones, personajes y tomas de cada historia |
 | `camara/` | Edita material grabado con cámara |
 | `investigador/` | Pruebas y propuestas de mejora |
+| `canal/` | Estudia cómo les va a los videos en YouTube y saca reglas para los próximos |
 
 ## Qué necesita
 
